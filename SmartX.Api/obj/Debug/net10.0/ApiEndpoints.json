@@ -1,0 +1,89 @@
+[
+  {
+    "ContainingType": "SmartX.Api.Endpoints.SensorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapSensorEndpoints\u003Eb__0_0",
+    "RelativePath": "sensors/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "profile",
+        "Type": "SmartX.Api.Models.SensorProfile",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartX.Api.Endpoints.SensorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapSensorEndpoints\u003Eb__0_1",
+    "RelativePath": "sensors/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartX.Api.Endpoints.SensorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapSensorEndpoints\u003Eb__0_3",
+    "RelativePath": "sensors/{deviceId}/attachments",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "deviceId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartX.Api.Endpoints.SensorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapSensorEndpoints\u003Eb__0_2",
+    "RelativePath": "telemetry/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SmartX.Api.Models.TelemetryIngestRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

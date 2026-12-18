@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\endpoints\\sensorendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:endpoints\\sensorendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\deploymenttreeseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\deploymenttreeseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\telemetryhistoryindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\telemetryhistoryindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\telemetryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\telemetryseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\endpoints\\topologyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:endpoints\\topologyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\meshtopologyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\meshtopologyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\endpoints\\commandendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:endpoints\\commandendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\endpoints\\insightendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:endpoints\\insightendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\models\\topologyviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:models\\topologyviews.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\collections\\meshgraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:collections\\meshgraph.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\telemetryprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\telemetryprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\endpoints\\historyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:endpoints\\historyendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\rangequerybenchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\rangequerybenchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\collections\\avltree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:collections\\avltree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\livedeviceregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\livedeviceregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\processinggate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\processinggate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\overridecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\overridecommandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\services\\insightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:services\\insightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|c:\\users\\emeris\\desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\smartx.api\\models\\insight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA298087-2EAA-F59E-55B8-5576D2BC7236}|SmartX.Api.csproj|solutionrelative:models\\insight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeploymentTreeSeed.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\DeploymentTreeSeed.cs",
+              "RelativeDocumentMoniker": "Services\\DeploymentTreeSeed.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\DeploymentTreeSeed.cs",
+              "RelativeToolTip": "Services\\DeploymentTreeSeed.cs",
+              "ViewState": "AgIAAAYAAAAAz8zMzMzovxcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:25:43.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TopologyEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\TopologyEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\TopologyEndpoints.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\TopologyEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\TopologyEndpoints.cs",
+              "ViewState": "AgIAADIAAADA/v///38XwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T22:01:18.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MeshTopologyService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\MeshTopologyService.cs",
+              "RelativeDocumentMoniker": "Services\\MeshTopologyService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\MeshTopologyService.cs",
+              "RelativeToolTip": "Services\\MeshTopologyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T21:39:33.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TopologyViews.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Models\\TopologyViews.cs",
+              "RelativeDocumentMoniker": "Models\\TopologyViews.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Models\\TopologyViews.cs",
+              "RelativeToolTip": "Models\\TopologyViews.cs",
+              "ViewState": "AgIAABwAAAAAAQAAAIAnwCkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T14:59:58.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MeshGraph.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Collections\\MeshGraph.cs",
+              "RelativeDocumentMoniker": "Collections\\MeshGraph.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Collections\\MeshGraph.cs",
+              "RelativeToolTip": "Collections\\MeshGraph.cs",
+              "ViewState": "AgIAAMMAAAAAlJmZmZnxv8gAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T14:34:44.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommandEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\CommandEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\CommandEndpoints.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\CommandEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\CommandEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T14:24:41.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HistoryEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\HistoryEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\HistoryEndpoints.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\HistoryEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\HistoryEndpoints.cs",
+              "ViewState": "AgIAAC8AAAAALTMzMzPzvzkAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T14:24:15.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RangeQueryBenchmark.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\RangeQueryBenchmark.cs",
+              "RelativeDocumentMoniker": "Services\\RangeQueryBenchmark.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\RangeQueryBenchmark.cs",
+              "RelativeToolTip": "Services\\RangeQueryBenchmark.cs",
+              "ViewState": "AgIAAHYAAABgUmZmZmYhwFMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T14:06:27.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TelemetrySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetrySeeder.cs",
+              "RelativeDocumentMoniker": "Services\\TelemetrySeeder.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetrySeeder.cs",
+              "RelativeToolTip": "Services\\TelemetrySeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:52:35.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TelemetryHistoryIndex.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetryHistoryIndex.cs",
+              "RelativeDocumentMoniker": "Services\\TelemetryHistoryIndex.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetryHistoryIndex.cs",
+              "RelativeToolTip": "Services\\TelemetryHistoryIndex.cs",
+              "ViewState": "AgIAADgAAABAamZmZuYuwC8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T01:50:44.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AvlTree.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Collections\\AvlTree.cs",
+              "RelativeDocumentMoniker": "Collections\\AvlTree.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Collections\\AvlTree.cs",
+              "RelativeToolTip": "Collections\\AvlTree.cs",
+              "ViewState": "AgIAADIAAAAAX2ZmZmYswNMAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T01:34:51.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LiveDeviceRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\LiveDeviceRegistry.cs",
+              "RelativeDocumentMoniker": "Services\\LiveDeviceRegistry.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\LiveDeviceRegistry.cs",
+              "RelativeToolTip": "Services\\LiveDeviceRegistry.cs",
+              "ViewState": "AgIAAEUAAAAAdWZmZmYZwEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T14:05:21.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SensorEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\SensorEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\SensorEndpoints.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\SensorEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\SensorEndpoints.cs",
+              "ViewState": "AgIAAC8AAAAAMDMzM7MawD4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T18:49:40.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProcessingGate.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\ProcessingGate.cs",
+              "RelativeDocumentMoniker": "Services\\ProcessingGate.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\ProcessingGate.cs",
+              "RelativeToolTip": "Services\\ProcessingGate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T18:46:17.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OverrideCommandService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\OverrideCommandService.cs",
+              "RelativeDocumentMoniker": "Services\\OverrideCommandService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\OverrideCommandService.cs",
+              "RelativeToolTip": "Services\\OverrideCommandService.cs",
+              "ViewState": "AgIAABQAAACAAQAAAAARwCYAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T00:09:39.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InsightEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\InsightEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\InsightEndpoints.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Endpoints\\InsightEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\InsightEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T23:53:10.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InsightService.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\InsightService.cs",
+              "RelativeDocumentMoniker": "Services\\InsightService.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\InsightService.cs",
+              "RelativeToolTip": "Services\\InsightService.cs",
+              "ViewState": "AgIAAEIAAADgZWZmZuYcwFMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-18T23:26:19.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Insight.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Models\\Insight.cs",
+              "RelativeDocumentMoniker": "Models\\Insight.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Models\\Insight.cs",
+              "RelativeToolTip": "Models\\Insight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T23:45:30.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TelemetryProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetryProcessor.cs",
+              "RelativeDocumentMoniker": "Services\\TelemetryProcessor.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Services\\TelemetryProcessor.cs",
+              "RelativeToolTip": "Services\\TelemetryProcessor.cs",
+              "ViewState": "AgIAAJMAAAAAipmZmRkewJ4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T00:52:00.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\emeris\\Desktop\\prog7312-2026-poe-part-3-st10443065-bonolo-dinkoanyane\\SmartX.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAABAzMzMzAwswDoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T23:03:55.99Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
